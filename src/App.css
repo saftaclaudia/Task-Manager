@@ -1,7 +1,61 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 .app-container {
   background-color: #f3f3fb;
   min-height: 100vh;
+  padding: 20px;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-btn-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+.add-btn {
+  background-color: #7b2cdf;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: backgroung-color 0.3s ease;
+}
+.add-btn:hover {
+  background-color: #9d4edd;
+}
+.add-btn:active {
+  transform: scale(0.95);
+}
+
+.task-section-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.todo-tasks-container,
+.inprogress-tasks-container {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #7b2cdf;
+  font-size: 20px;
+
+  padding-bottom: 10px;
+}
+.tasks-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
